@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.netlify.thriving_mousse_304db0.twa",
+      "sha256_cert_fingerprints": [
+        "25:B2:B2:D3:5B:E0:A6:9F:6F:49:29:5C:31:E7:B8:FB:F6:97:D3:C8:60:C2:8E:C9:67:44:68:62:EB:CA:1D:0D"
+      ]
+    }
+  }
+]
